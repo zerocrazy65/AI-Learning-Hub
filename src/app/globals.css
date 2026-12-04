@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --font-thai: "IBM Plex Sans Thai";
+  --font-latin: "Plus Jakarta Sans";
+  --font-code: "JetBrains Mono";
+  --bg-canvas: #f4f7f6;
+  --bg-surface: #ffffff;
+  --bg-subtle: #ebf0ee;
+  --border-default: #d7e0dd;
+  --ink-primary: #151b1e;
+  --ink-secondary: #435058;
+  --accent-primary: #0f766e;
+  --accent-primary-soft: #ccfbf1;
+  --accent-amber: #9a4306;
+  --accent-amber-soft: #fef3c7;
+  --accent-terracotta: #b53a09;
+  --accent-terracotta-soft: #ffedd5;
+}
+
+.dark {
+  --bg-canvas: #0e1113;
+  --bg-surface: #161b1e;
+  --bg-subtle: #1e2529;
+  --border-default: #283137;
+  --ink-primary: #f2f4f5;
+  --ink-secondary: #a3b0b8;
+  --accent-primary: #2dd4bf;
+  --accent-primary-soft: #134e4a;
+  --accent-amber: #f59e0b;
+  --accent-amber-soft: #451a03;
+  --accent-terracotta: #fb923c;
+  --accent-terracotta-soft: #431407;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-subtle: var(--bg-subtle);
+  --color-line: var(--border-default);
+  --color-ink: var(--ink-primary);
+  --color-muted: var(--ink-secondary);
+  --color-teal: var(--accent-primary);
+  --color-teal-soft: var(--accent-primary-soft);
+  --color-amber: var(--accent-amber);
+  --color-amber-soft: var(--accent-amber-soft);
+  --color-terracotta: var(--accent-terracotta);
+  --color-terracotta-soft: var(--accent-terracotta-soft);
+  --font-sans: var(--font-thai), var(--font-latin), system-ui, sans-serif;
+  --font-mono: var(--font-code), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+code, pre {
+  font-family: var(--font-mono);
+}
+
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* Custom subtle scrollbars for contained code & tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-default);
+  border-radius: 9999px;
+}
