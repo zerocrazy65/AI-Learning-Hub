@@ -11,6 +11,25 @@ export interface LessonItem {
   keyConcepts: string[];
 }
 
+export interface LessonSection {
+  headingTh: string;
+  bodyTh: string;
+  bulletsTh?: string[];
+}
+
+export interface LessonDeepDive {
+  whyItMattersTh: string;
+  sections: LessonSection[];
+  codeExample?: {
+    titleTh: string;
+    lang: string;
+    code: string;
+  };
+  doListTh: string[];
+  dontListTh: string[];
+  keyTakeawayTh: string;
+}
+
 export interface TocGuideItem {
   id: string;
   titleTh: string;

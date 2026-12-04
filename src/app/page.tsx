@@ -12,21 +12,22 @@ export default function HomePage() {
         <div className="grid items-center gap-6 p-6 sm:p-8 lg:grid-cols-12 lg:p-10">
           <div className="min-w-0 space-y-5 lg:col-span-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-teal/30 bg-teal-soft px-3 py-1 text-xs font-semibold text-teal">
-              <span>หลักสูตร AI Engineering สำหรับ Web Developer · ฉบับภาษาไทย</span>
+              <span>คลังสรุป Deep Research ปี 2026 · อ่านครบ 45 บทเรียนภาษาไทย</span>
             </div>
 
             <h1 className="text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-4xl lg:text-[2.6rem]">
-              เปลี่ยนจากผู้ใช้แชต AI สู่{" "}
-              <span className="text-teal">Production AI Engineer</span>
+              คู่มือสรุป{" "}
+              <span className="text-teal">AI Engineering ฉบับ Deep Research</span>{" "}
+              สำหรับนักพัฒนาเว็บ
             </h1>
 
             <p className="max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
-              หลักสูตรวิศวกรรม AI ครบวงจร <strong className="text-ink">{PROGRAM_STATS.totalHours} ชั่วโมง</strong>{" "}
-              ({PROGRAM_STATS.totalHoursWithProjects} ชม. รวมโปรเจกต์ Portfolio) สำหรับนักพัฒนาเว็บ{" "}
-              <code className="rounded bg-subtle px-1.5 py-0.5 text-xs text-ink">TypeScript</code> ·{" "}
-              <code className="rounded bg-subtle px-1.5 py-0.5 text-xs text-ink">Next.js</code> ·{" "}
-              <code className="rounded bg-subtle px-1.5 py-0.5 text-xs text-ink">PostgreSQL</code>{" "}
-              จัดเรียงการเล่าเรื่องใหม่ให้อ่านสนุก มีภาพประกอบ สารบัญไกด์ไลน์ และเครื่องมือจำลอง Interactive
+              รวบรวมและเรียบเรียงงานวิจัยเชิงลึกทั้งหมดของคุณไว้ในที่เดียว ครอบคลุมตั้งแต่{" "}
+              <strong className="text-ink">
+                กลไก Token/Prompt Caching, PostgreSQL Hybrid RAG, Agent Workflows, Docs-as-Code,
+                DuckDB-Wasm/Text-to-SQL, Figma MCP/C2PA, Stateless MCP 2026-07-28 ไปจนถึง Production Security &amp; OWASP 2026
+              </strong>{" "}
+              ทุกบทมีคำอธิบายภาษาไทย ตัวเลขจริง ตัวอย่างโค้ด Do/Don&apos;t และเครื่องมือทดลอง Interactive
             </p>
 
             {/* Quick Stats */}
@@ -47,10 +48,10 @@ export default function HomePage() {
 
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
-                href="/modules/01-ai-fundamentals"
+                href="/modules/01-ai-fundamentals/1-1"
                 className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-teal px-5 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90 dark:text-[#0E1113]"
               >
-                เริ่มเรียน Module 01
+                เริ่มอ่านบท 1.1 ทันที
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
