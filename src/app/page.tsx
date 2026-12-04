@@ -10,7 +10,7 @@ export default function HomePage() {
       {/* Editorial Hero Section */}
       <section className="overflow-hidden rounded-3xl border border-line bg-surface shadow-sm">
         <div className="grid items-center gap-6 p-6 sm:p-8 lg:grid-cols-12 lg:p-10">
-          <div className="space-y-5 lg:col-span-7">
+          <div className="min-w-0 space-y-5 lg:col-span-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-teal/30 bg-teal-soft px-3 py-1 text-xs font-semibold text-teal">
               <span>หลักสูตร AI Engineering สำหรับ Web Developer · ฉบับภาษาไทย</span>
             </div>

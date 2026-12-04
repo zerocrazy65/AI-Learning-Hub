@@ -159,7 +159,7 @@ export function RoadmapClient() {
             >
               {/* Phase Header with Custom Editorial Illustration */}
               <div className="grid items-center gap-6 lg:grid-cols-12">
-                <div className="space-y-2 lg:col-span-7">
+                <div className="min-w-0 space-y-2 lg:col-span-7">
                   <div className="flex flex-wrap items-center gap-2">
                     <span
                       className={`rounded-full border px-3 py-0.5 text-xs font-semibold ${style.badge}`}
@@ -254,7 +254,7 @@ export function RoadmapClient() {
       </section>
 
       {/* Quick Index Table for Fast Jumping */}
-      <section className="rounded-2xl border border-line bg-surface p-5 sm:p-6">
+      <section className="min-w-0 overflow-hidden rounded-2xl border border-line bg-surface p-5 sm:p-6">
         <h2 className="text-lg font-bold text-ink">ตารางสรุปสารบัญแบบย่อ (Quick Index)</h2>
         <p className="mt-1 text-xs text-muted">
           ดูภาพรวมทุกโมดูลในตารางเดียว เลื่อนซ้าย-ขวาได้บนมือถือ

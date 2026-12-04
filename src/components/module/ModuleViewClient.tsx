@@ -55,7 +55,7 @@ export function ModuleViewClient({ mod, prev, next }: Props) {
       </nav>
 
       {/* Mobile-First Collapsible Guided TOC Drawer */}
-      <div className="sticky top-16 z-30 -mx-4 border-y border-line bg-surface/95 px-4 py-2.5 backdrop-blur-md lg:hidden">
+      <div className="sticky top-16 z-30 rounded-2xl border border-line bg-surface/95 px-4 py-2.5 shadow-xs backdrop-blur-md lg:hidden">
         <button
           type="button"
           onClick={() => setMobileTocOpen((v) => !v)}
@@ -91,16 +91,16 @@ export function ModuleViewClient({ mod, prev, next }: Props) {
       {/* Hero Banner for Module */}
       <header className="overflow-hidden rounded-3xl border border-line bg-surface shadow-sm">
         <div className="grid items-center gap-6 p-5 sm:p-8 lg:grid-cols-12">
-          <div className="space-y-4 lg:col-span-8">
+          <div className="min-w-0 space-y-4 lg:col-span-8">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-full border border-teal/30 bg-teal-soft px-3 py-0.5 font-mono text-xs font-bold text-teal">
+              <span className="rounded-full border border-teal/30 bg-teal-soft px-3 py-1 font-mono text-xs font-bold text-teal">
                 ลำดับที่ {mod.sequencePosition}/8 · {mod.code}
               </span>
-              <span className="inline-flex items-center gap-1 rounded-full bg-subtle px-2.5 py-0.5 font-mono text-xs text-muted">
+              <span className="inline-flex items-center gap-1 rounded-full bg-subtle px-2.5 py-1 font-mono text-xs text-muted">
                 <Clock className="h-3.5 w-3.5" />
                 {mod.hours} ชม. (อ่านสรุป ~{mod.estimatedReadMin} นาที)
               </span>
-              <span className="rounded-full bg-subtle px-2.5 py-0.5 font-mono text-xs text-ink">
+              <span className="rounded-full bg-subtle px-2.5 py-1 font-mono text-xs text-ink">
                 เรียนจบ {doneInModule}/{mod.lessons.length} บท
               </span>
             </div>
@@ -118,7 +118,7 @@ export function ModuleViewClient({ mod, prev, next }: Props) {
               {mod.stackTags.map((tag) => (
                 <span
                   key={tag}
-                  className="rounded-md border border-line bg-canvas px-2 py-0.5 font-mono text-xs text-ink"
+                  className="rounded-md border border-line bg-canvas px-2.5 py-1 font-mono text-xs text-ink"
                 >
                   {tag}
                 </span>
@@ -141,7 +141,7 @@ export function ModuleViewClient({ mod, prev, next }: Props) {
 
       {/* Main 2-Column Editorial Grid: Content + Sticky Guided TOC Rail */}
       <div className="grid items-start gap-8 lg:grid-cols-12">
-        <article className="space-y-10 lg:col-span-8">
+        <article className="min-w-0 space-y-10 lg:col-span-8">
           {/* Guided Reading Card */}
           <section className="rounded-2xl border border-amber/35 bg-amber-soft/30 p-5 sm:p-6">
             <div className="flex items-center gap-2 text-amber">
@@ -246,7 +246,7 @@ export function ModuleViewClient({ mod, prev, next }: Props) {
                           {lesson.keyConcepts.map((kc) => (
                             <span
                               key={kc}
-                              className="rounded-md border border-line bg-canvas px-2 py-0.5 text-xs text-ink"
+                              className="rounded-md border border-line bg-canvas px-2.5 py-1 text-xs text-ink"
                             >
                               {kc}
                             </span>
@@ -450,7 +450,7 @@ export function ModuleViewClient({ mod, prev, next }: Props) {
               </h3>
               <ul className="grid gap-2.5 sm:grid-cols-2">
                 {mod.references.map((ref) => (
-                  <li key={ref.url}>
+                  <li key={ref.url} className="min-w-0">
                     <a
                       href={ref.url}
                       target="_blank"
