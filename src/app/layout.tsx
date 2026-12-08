@@ -1,12 +1,54 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { TopNav } from "@/components/layout/TopNav";
 import "./globals.css";
 
+const SITE_URL = "https://ai-learning.katapat.dev";
+const SITE_NAME = "AI Learning Hub";
+const SITE_TITLE = "AI Learning Hub — คู่มือสรุป AI Engineering ฉบับ Deep Research";
+const SITE_DESCRIPTION =
+  "คลังสรุปความรู้ AI Engineering 45 บทเรียนภาษาไทยสำหรับนักพัฒนาเว็บ ครอบคลุม Context Engineering, PostgreSQL Hybrid RAG, Stateless MCP 2026-07-28 และ OWASP 2026";
+const OG_IMAGE_URL = `${SITE_URL}/og-cover.png`;
+const OG_IMAGE_ALT =
+  "AI Learning Hub — คู่มือสรุป AI Engineering ฉบับ Deep Research สำหรับนักพัฒนาเว็บ";
+
+export const viewport: Viewport = {
+  themeColor: "#0F766E",
+};
+
 export const metadata: Metadata = {
-  title: "AI Learning Hub — หลักสูตร AI Engineering สำหรับ Web Developer",
-  description:
-    "คู่มือและเว็บการเรียนรู้ AI Engineering 132 ชั่วโมง (TypeScript, Next.js, PostgreSQL, Hybrid RAG, Stateless MCP 2026-07-28, OWASP 2026) พร้อมสารบัญไกด์ไลน์และเครื่องมือจำลองแบบ Interactive",
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
+  robots: {
+    index: false,
+    follow: false,
+  },
+  icons: {
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+  },
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    url: SITE_URL,
+    locale: "th_TH",
+    images: [
+      {
+        url: OG_IMAGE_URL,
+        width: 1200,
+        height: 630,
+        alt: OG_IMAGE_ALT,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [OG_IMAGE_URL],
+  },
 };
 
 export default function RootLayout({
